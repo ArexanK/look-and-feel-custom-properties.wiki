@@ -1,5 +1,4 @@
-### Deze deeltaak hoort bij het gedragscriterium:
-### Probleemoplossend vermogen: Je gebruikt aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving om een passende oplossing voor een opdrachtgever te realiseren
+Deze deeltaak hoort bij het gedragscriterium:Probleemoplossend vermogen: Je gebruikt aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving om een passende oplossing voor een opdrachtgever te realiseren
 
 Voor deze deeltaak heb ik custom properties toegepast aan living style guide pagina Buttons.
 hiervoor heb ik dry method gebruikt bij CSS en container query gebruikt om het responsive te maken. 
