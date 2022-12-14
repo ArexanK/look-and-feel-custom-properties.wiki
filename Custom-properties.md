@@ -36,5 +36,9 @@ margin: 1rem;
 ```
 ***
 
-# Container queries 
+# Container queries & Media Queries
+
+<img width="818" alt="Screenshot 2022-12-14 at 08 58 58" src="https://user-images.githubusercontent.com/94745953/207540052-d260ccd6-abe6-4eb9-94b8-4b7bdd00ff78.png">
+
+<img width="793" alt="Screenshot 2022-12-14 at 08 58 39" src="https://user-images.githubusercontent.com/94745953/207540067-69976a6b-57fc-4aad-bd76-06c6b40ee72d.png">
 
